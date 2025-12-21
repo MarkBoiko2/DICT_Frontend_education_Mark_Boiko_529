@@ -1,12 +1,116 @@
+/* Чтобы размеры считались нормально */
+* { box-sizing: border-box; }
+
 body {
     font-family: Arial, sans-serif;
     background-color: #ffffff;
     color: #222;
     text-align: center;
-    margin: 20px;
+    margin: 10px;
 }
 
+/* Базовое поведение для всех картинок */
 img {
-    width: 300px;
-    margin-top: 20px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+header h1 {
+    margin: 12px 0 6px;
+}
+
+header p {
+    margin: 0;
+}
+
+/* Баннер */
+section[aria-label="Банер"] img {
+    width: min(900px, 100%);
+    margin-top: 12px;
+}
+
+/* =========================
+   Наука
+   ========================= */
+.science {
+    background: #0f0f10;
+    color: #fff;
+    padding: 48px 20px 24px; /*  */
+}
+
+.science__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+}
+
+.science__inner img {
+    width: min(720px, 100%);
+    height: auto;
+    border-radius: 16px;
+}
+
+.science__caption h2 {
+    font-size: 44px;
+    margin: 10px 0 6px;
+}
+
+.science__caption p {
+    margin: 0;
+    opacity: 0.9;
+    font-size: 18px;
+}
+
+/* =========================
+   Нам довіряють (логотипы)
+   ========================= */
+#trusted {
+    background: #0f0f10;
+    color: #fff;
+    padding: 18px 20px 44px; /* подняли заголовок выше */
+}
+
+#trusted h2 {
+    margin: 0 0 26px;
+}
+
+#trusted .logos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 36px;
+    align-items: center;
+    justify-items: center;
+}
+
+/* Общие правила для логотипов */
+#trusted .logo {
+    display: block;
+    max-width: 240px;
+    height: 64px;
+    width: auto;
+}
+
+/* Монохромные логотипы — делаем светлыми на черном фоне */
+#trusted .logo--invert {
+    filter: brightness(0) invert(1);
+    opacity: 1;
+}
+
+/* Иконки (Viber/Telegram)*/
+#trusted .logo--icon {
+    height: 78px;
+    width: 78px;    /* квадрат*/
+    max-width: none;
+    filter: none;
+    opacity: 1;
 }

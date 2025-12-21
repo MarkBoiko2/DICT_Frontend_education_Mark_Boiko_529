@@ -3,14 +3,231 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Homepage | Department of Information and Communication Technologies</title>
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-<h1>Вітаємо на сайті кафедри Інформаційних і комунікаційних технологій ім. О.О.Зеленського!</h1>
-<p>Це перший тестовий варіант нашого навчального проекту.</p>
+    <title>Кафедра ІКТ ХАІ — Домашня сторінка</title>
 
-<img src="images/DICT_logo_medium_512x241.png" alt="Логотип кафедри">
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+<!-- HEADER -->
+<header id="top">
+    <div>
+        <a href="#top" aria-label="На початок сторінки">
+            <img
+                    src="assets/img/DICT_logo_medium_512x241.png"
+                    alt="Логотип кафедри"
+                    title="Логотип кафедри"
+                    width="256"
+            />
+        </a>
+
+        <nav aria-label="Головне меню">
+            <ul>
+                <li><a href="#specialties">Спеціальності</a></li>
+                <li><a href="#numbers">Якщо в числах</a></li>
+                <li><a href="#reviews">Відгуки</a></li>
+                <li><a href="#science">Наука</a></li>
+                <li><a href="#trusted">Нам довіряють</a></li>
+                <li><a href="#contact">Контакти</a></li>
+                <li><a href="#news">Новини</a></li>
+            </ul>
+        </nav>
+
+        <!-- Іконка пошуку + перемикання мов -->
+        <div>
+            <button type="button" aria-label="Пошук">🔍</button>
+            <a href="#" aria-label="Перемикнути мову на English">EN</a>
+        </div>
+    </div>
+</header>
+
+<!-- MAIN -->
+<main>
+    <!-- Банер -->
+    <section aria-label="Банер">
+        <h1>Вітаємо на сайті кафедри Інформаційних і комунікаційних технологій ім. О.О. Зеленського!</h1>
+        <p>Це перший тестовий варіант нашого навчального проєкту.</p>
+
+        <h2>Створюй майбутнє. Тут і зараз!</h2>
+        <p>
+            Вибери не просто освіту — обери шлях до свого технологічного майбутнього!
+            Кафедра ІКТ ХАІ — це місце, де ідеї стають реальністю, а знання відкривають
+            двері до кар’єри мрії. Почни свій шлях вже сьогодні!
+        </p>
+
+        <img
+                src="assets/img/image.png"
+                alt="Банер кафедри"
+                title="Банер кафедри"
+        />
+    </section>
+
+    <!-- Наші спеціальності -->
+    <section id="specialties">
+        <h2>Наші спеціальності</h2>
+        <p>
+            Ми спеціалізуємось на підготовці фахівців в області мережевих, програмних та
+            інформаційних технологій за двома напрямками 172 — Електронні комунікації та
+            радіотехніка і 126 — Інформаційні системи та технології.
+        </p>
+
+        <div>
+            <article>
+                <h3>172</h3>
+                <p>Електронні комунікації та радіотехніка</p>
+            </article>
+
+            <article>
+                <h3>126</h3>
+                <p>Інформаційні системи та технології</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Якщо в числах -->
+    <section id="numbers">
+        <h2>Якщо в числах</h2>
+
+        <div>
+            <article>
+                <h3>18</h3>
+                <p>Викладачів</p>
+            </article>
+
+            <article>
+                <h3>65</h3>
+                <p>Дисциплін</p>
+            </article>
+
+            <article>
+                <h3>1200+</h3>
+                <p>Випускників</p>
+            </article>
+
+            <article>
+                <h3>∞</h3>
+                <p>Можливостей для розвитку</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Відгуки випускників + AUDIO -->
+    <section id="reviews">
+        <h2>#DICTExperience</h2>
+
+        <div aria-label="Карусель відгуків">
+            <button type="button" aria-label="Попередній відгук">◀</button>
+
+            <div>
+                <article>
+                    <h3>Випускник 1</h3>
+                    <p>Кафедра дала мені сильну базу й мотивацію працювати над реальними проєктами.</p>
+                </article>
+
+                <article>
+                    <h3>Випускник 2</h3>
+                    <p>Навчання допомогло сформувати портфоліо та отримати першу роботу в ІТ.</p>
+                </article>
+            </div>
+
+            <button type="button" aria-label="Наступний відгук">▶</button>
+        </div>
+
+        <p><strong>Аудіо-відгук:</strong></p>
+        <audio controls>
+            <source src="assets/media/file_example_MP3_700KB.mp3" type="audio/mpeg" />
+            Ваш браузер не підтримує аудіо.
+        </audio>
+    </section>
+
+    <!-- Наука та інновації -->
+    <section id="science" class="science">
+        <div class="science__inner">
+            <img
+                    src="assets/img/Science.png"
+                    alt="Наука та інновації"
+                    title="Наука та інновації"
+            />
+
+            <div class="science__caption">
+                <h2>Наука та інновації</h2>
+                <p>Від аудиторії — до реального проєкту</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Нам довіряють (5 логотипов) -->
+    <section id="trusted">
+        <h2>Нам довіряють</h2>
+
+        <div class="logos" aria-label="Логотипи компаній-партнерів">
+            <img class="logo logo--invert" src="assets/img/dataart.svg" alt="DataArt" title="DataArt" />
+            <img class="logo logo--icon"   src="assets/img/viber.svg"   alt="Viber"   title="Viber" />
+            <img class="logo logo--icon"   src="assets/img/telegram.svg" alt="Telegram" title="Telegram" />
+            <img class="logo logo--invert" src="assets/img/softserve.svg" alt="SoftServe" title="SoftServe" />
+            <img class="logo logo--invert" src="assets/img/sigma.svg"   alt="Sigma Software" title="Sigma Software" />
+        </div>
+    </section>
+
+    <!-- Контакти -->
+    <section id="contact">
+        <h2>Контакти</h2>
+
+        <address>
+            <p>61070, Харків, вул. Вадима Манька, 17</p>
+            <p>НАУ ім. М.Є. Жуковського “ХАІ”</p>
+            <p>Кафедра інформаційно-комунікаційних технологій №504</p>
+            <p><a href="mailto:k504@khai.edu">k504@khai.edu</a></p>
+            <p><a href="tel:+380995025775">+38 (099) 502-57-75</a></p>
+        </address>
+    </section>
+
+    <!-- Новини + VIDEO -->
+    <section id="news">
+        <h2>Новини</h2>
+
+        <video autoplay muted loop playsinline>
+            <source src="assets/media/file_example_MP4_480_1_5MG.mp4" type="video/mp4" />
+            Ваш браузер не підтримує відео.
+        </video>
+
+        <div aria-label="Карусель новин">
+            <button type="button" aria-label="Попередня новина">◀</button>
+
+            <div>
+                <article>
+                    <h3>Заголовок новини</h3>
+                    <p>Тут буде блок новин (плейсхолдер).</p>
+                </article>
+
+                <article>
+                    <h3>Заголовок новини</h3>
+                    <p>Тут буде блок новин (плейсхолдер).</p>
+                </article>
+            </div>
+
+            <button type="button" aria-label="Наступна новина">▶</button>
+        </div>
+    </section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <div>
+        <img
+                src="assets/img/DICT_logo_medium_512x241.png"
+                alt="Логотип кафедри"
+                title="Логотип кафедри"
+                width="256"
+        />
+        <p><strong>Контакти:</strong></p>
+        <p><a href="mailto:k504@khai.edu">k504@khai.edu</a></p>
+        <p><a href="tel:+380995025775">+38 (099) 502-57-75</a></p>
+
+        <small>© Кафедра ІКТ ХАІ</small>
+    </div>
+</footer>
+
 <script src="js/main.js"></script>
 </body>
 </html>
