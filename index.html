@@ -115,7 +115,6 @@
     <section id="reviews">
         <h2>#DICTExperience</h2>
 
-        <!-- Карусель (може бути просто розміткою без JS) -->
         <div aria-label="Карусель відгуків">
             <button type="button" aria-label="Попередній відгук">◀</button>
 
@@ -142,31 +141,31 @@
     </section>
 
     <!-- Наука та інновації -->
-    <section id="science">
-        <h2>Наука та інновації</h2>
-        <h3>Від аудиторії — до реального проєкту</h3>
-        <p>
-            Наші студенти не просто вивчають теорію — вони беруть участь у реальних проєктах,
-            розробляють ІТ-рішення, створюють стартапи та співпрацюють з компаніями-партнерами.
-            На кафедрі діють наукові гуртки, лабораторії та ініціативи, де кожен може реалізувати
-            себе ще під час навчання.
-        </p>
+    <section id="science" class="science">
+        <div class="science__inner">
+            <img
+                    src="assets/img/Science.png"
+                    alt="Наука та інновації"
+                    title="Наука та інновації"
+            />
 
-        <img
-                src="assets/img/Science.png"
-                alt="Наука та інновації"
-                title="Наука та інновації"
-        />
+            <div class="science__caption">
+                <h2>Наука та інновації</h2>
+                <p>Від аудиторії — до реального проєкту</p>
+            </div>
+        </div>
     </section>
 
-    <!-- Нам довіряють -->
+    <!-- Нам довіряють (5 логотипов) -->
     <section id="trusted">
         <h2>Нам довіряють</h2>
 
         <div class="logos" aria-label="Логотипи компаній-партнерів">
-            <img src="assets/img/epam.svg" alt="EPAM" title="EPAM" />
-            <img src="assets/img/nix.svg" alt="NIX" title="NIX" />
-            <img src="assets/img/softserve.svg" alt="SoftServe" title="SoftServe" />
+            <img class="logo logo--invert" src="assets/img/dataart.svg" alt="DataArt" title="DataArt" />
+            <img class="logo logo--icon"   src="assets/img/viber.svg"   alt="Viber"   title="Viber" />
+            <img class="logo logo--icon"   src="assets/img/telegram.svg" alt="Telegram" title="Telegram" />
+            <img class="logo logo--invert" src="assets/img/softserve.svg" alt="SoftServe" title="SoftServe" />
+            <img class="logo logo--invert" src="assets/img/sigma.svg"   alt="Sigma Software" title="Sigma Software" />
         </div>
     </section>
 
@@ -183,7 +182,7 @@
         </address>
     </section>
 
-    <!-- Новини + VIDEO autoplay без controls -->
+    <!-- Новини + VIDEO -->
     <section id="news">
         <h2>Новини</h2>
 
@@ -192,7 +191,6 @@
             Ваш браузер не підтримує відео.
         </video>
 
-        <!-- Карусель новин (розмітка) -->
         <div aria-label="Карусель новин">
             <button type="button" aria-label="Попередня новина">◀</button>
 
