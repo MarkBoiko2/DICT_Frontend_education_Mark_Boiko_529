@@ -4,7 +4,6 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Кафедра ІКТ ХАІ — Домашня сторінка</title>
-
     <link rel="stylesheet" href="css/style.css" />
 </head>
 
@@ -28,12 +27,13 @@
                 <li><a href="#reviews">Відгуки</a></li>
                 <li><a href="#science">Наука</a></li>
                 <li><a href="#trusted">Нам довіряють</a></li>
+                <li><a href="#admission">Вступ</a></li>
                 <li><a href="#contact">Контакти</a></li>
+                <li><a href="#plan">Навчальний план</a></li>
                 <li><a href="#news">Новини</a></li>
             </ul>
         </nav>
 
-        <!-- Іконка пошуку + перемикання мов -->
         <div>
             <button type="button" aria-label="Пошук">🔍</button>
             <a href="#" aria-label="Перемикнути мову на English">EN</a>
@@ -111,7 +111,7 @@
         </div>
     </section>
 
-    <!-- Відгуки випускників + AUDIO -->
+    <!-- Відгуки + AUDIO -->
     <section id="reviews">
         <h2>#DICTExperience</h2>
 
@@ -140,7 +140,7 @@
         </audio>
     </section>
 
-    <!-- Наука та інновації -->
+    <!-- Наука -->
     <section id="science" class="science">
         <div class="science__inner">
             <img
@@ -156,21 +156,20 @@
         </div>
     </section>
 
-    <!-- Нам довіряють (5 логотипов) -->
+    <!-- Нам довіряють -->
     <section id="trusted">
         <h2>Нам довіряють</h2>
 
         <div class="logos" aria-label="Логотипи компаній-партнерів">
             <img class="logo logo--invert" src="assets/img/dataart.svg" alt="DataArt" title="DataArt" />
-            <img class="logo logo--icon"   src="assets/img/viber.svg"   alt="Viber"   title="Viber" />
+            <img class="logo logo--icon"   src="assets/img/viber.svg" alt="Viber" title="Viber" />
             <img class="logo logo--icon"   src="assets/img/telegram.svg" alt="Telegram" title="Telegram" />
             <img class="logo logo--invert" src="assets/img/softserve.svg" alt="SoftServe" title="SoftServe" />
-            <img class="logo logo--invert" src="assets/img/sigma.svg"   alt="Sigma Software" title="Sigma Software" />
+            <img class="logo logo--invert" src="assets/img/sigma.svg" alt="Sigma Software" title="Sigma Software" />
         </div>
     </section>
 
-    <!-- Контакти -->
-    <!-- Вступ 2025 (форма) -->
+    <!-- Вступ -->
     <section id="admission" class="admission">
         <h2>Вступ 2025</h2>
 
@@ -179,7 +178,6 @@
                 <img src="assets/img/boy%202.png" alt="Фото для форми вступу" />
             </div>
 
-            <!-- Права частина: форма -->
             <form class="admission__form" action="#" method="post">
                 <label>
                     Ваше ім’я та прізвище
@@ -230,6 +228,8 @@
             </form>
         </div>
     </section>
+
+    <!-- Контакти -->
     <section id="contact">
         <h2>Контакти</h2>
 
@@ -242,6 +242,86 @@
         </address>
     </section>
 
+    <!-- Навчальний план -->
+    <section id="plan">
+        <h2>Навчальний план (1 курс)</h2>
+
+        <div class="table-wrap">
+            <table class="plan-table">
+                <caption>Дисципліни та кількість кредитів за семестрами</caption>
+
+                <thead>
+                <tr>
+                    <th colspan="4">1 курс</th>
+                </tr>
+                <tr>
+                    <th>1 семестр</th>
+                    <th>Кредити</th>
+                    <th>2 семестр</th>
+                    <th>Кредити</th>
+                </tr>
+                </thead>
+
+                <tbody>
+                <tr>
+                    <td>Мовні компетентності (іноземна мова)</td>
+                    <td>3.00</td>
+                    <td>Іноземна мова</td>
+                    <td>3.00</td>
+                </tr>
+                <tr>
+                    <td>Українські студії</td>
+                    <td>3.00</td>
+                    <td>Формування системного наукового світогляду (за вибором)</td>
+                    <td>3.00</td>
+                </tr>
+                <tr>
+                    <td>Правова компетентність (на вибір)</td>
+                    <td>3.00</td>
+                    <td>Основи теорії кіл</td>
+                    <td>4.00</td>
+                </tr>
+                <tr>
+                    <td>Вища математика</td>
+                    <td>5.00</td>
+                    <td>Вища математика</td>
+                    <td>5.00</td>
+                </tr>
+                <tr>
+                    <td>Дискретна математика</td>
+                    <td>5.00</td>
+                    <td>Фізика</td>
+                    <td>5.00</td>
+                </tr>
+                <tr>
+                    <td>Основи інфокомунікацій</td>
+                    <td>5.00</td>
+                    <td>Алгоритми і структури даних</td>
+                    <td>4.00</td>
+                </tr>
+                <tr>
+                    <td>Програмування на Python</td>
+                    <td>4.50</td>
+                    <td>Програмування на Python</td>
+                    <td>4.50</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="plan-desc">
+            <p>
+                Перший курс формує базові компетентності: гуманітарні дисципліни, математичну підготовку
+                та фундаментальні основи ІТ й інфокомунікацій. У 1 семестрі акцент на вищій та дискретній
+                математиці, основах інфокомунікацій і старті програмування на Python.
+            </p>
+            <p>
+                У 2 семестрі додаються фізика, основи теорії кіл та алгоритми і структури даних.
+                Програмування на Python продовжується для закріплення практичних навичок.
+            </p>
+        </div>
+    </section>
+
     <!-- Новини + VIDEO -->
     <section id="news">
         <h2>Новини</h2>
@@ -251,22 +331,26 @@
             Ваш браузер не підтримує відео.
         </video>
 
-        <div aria-label="Карусель новин">
-            <button type="button" aria-label="Попередня новина">◀</button>
+        <div aria-label="Карусель новин" class="news__carousel">
+            <button type="button" aria-label="Попередня новина" class="news__btn">◀</button>
 
-            <div>
-                <article>
-                    <h3>Заголовок новини</h3>
-                    <p>Тут буде блок новин (плейсхолдер).</p>
+            <div class="news__list">
+                <article class="news__item">
+                    <div class="news__content">
+                        <h3>Заголовок новини</h3>
+                        <p>Тут буде блок новин (плейсхолдер).</p>
+                    </div>
                 </article>
 
-                <article>
-                    <h3>Заголовок новини</h3>
-                    <p>Тут буде блок новин (плейсхолдер).</p>
+                <article class="news__item">
+                    <div class="news__content">
+                        <h3>Заголовок новини</h3>
+                        <p>Тут буде блок новин (плейсхолдер).</p>
+                    </div>
                 </article>
             </div>
 
-            <button type="button" aria-label="Наступна новина">▶</button>
+            <button type="button" aria-label="Наступна новина" class="news__btn">▶</button>
         </div>
     </section>
 </main>
@@ -291,83 +375,4 @@
 <script src="js/main.js"></script>
 </body>
 </html>
-<!-- Навчальний план (таблиця) -->
-<section id="plan">
-    <h2>Навчальний план (1 курс)</h2>
 
-    <div class="table-wrap">
-        <table class="plan-table">
-            <caption>Дисципліни та кількість кредитів за семестрами</caption>
-
-            <thead>
-            <tr>
-                <th colspan="4">1 курс</th>
-            </tr>
-            <tr>
-                <th>1 семестр</th>
-                <th>Кредити</th>
-                <th>2 семестр</th>
-                <th>Кредити</th>
-            </tr>
-            </thead>
-
-            <tbody>
-            <tr>
-                <td>Мовні компетентності (іноземна мова)</td>
-                <td>3.00</td>
-                <td>Іноземна мова</td>
-                <td>3.00</td>
-            </tr>
-            <tr>
-                <td>Українські студії</td>
-                <td>3.00</td>
-                <td>Формування системного наукового світогляду (за вибором)</td>
-                <td>3.00</td>
-            </tr>
-            <tr>
-                <td>Правова компетентність (на вибір)</td>
-                <td>3.00</td>
-                <td>Основи теорії кіл</td>
-                <td>4.00</td>
-            </tr>
-            <tr>
-                <td>Вища математика</td>
-                <td>5.00</td>
-                <td>Вища математика</td>
-                <td>5.00</td>
-            </tr>
-            <tr>
-                <td>Дискретна математика</td>
-                <td>5.00</td>
-                <td>Фізика</td>
-                <td>5.00</td>
-            </tr>
-            <tr>
-                <td>Основи інфокомунікацій</td>
-                <td>5.00</td>
-                <td>Алгоритми і структури даних</td>
-                <td>4.00</td>
-            </tr>
-            <tr>
-                <td>Програмування на Python</td>
-                <td>4.50</td>
-                <td>Програмування на Python</td>
-                <td>4.50</td>
-            </tr>
-            </tbody>
-        </table>
-    </div>
-
-    <!-- Опис під таблицею -->
-    <div class="plan-desc">
-        <p>
-            Перший курс формує базові компетентності: гуманітарні дисципліни, математичну підготовку
-            та фундаментальні основи ІТ й інфокомунікацій. У 1 семестрі акцент на вищій та дискретній
-            математиці, основах інфокомунікацій і старті програмування на Python.
-        </p>
-        <p>
-            У 2 семестрі додаються фізика, основи теорії кіл та алгоритми і структури даних.
-            Програмування на Python продовжується для закріплення практичних навичок.
-        </p>
-    </div>
-</section>
