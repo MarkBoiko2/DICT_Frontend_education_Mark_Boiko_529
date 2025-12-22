@@ -170,6 +170,66 @@
     </section>
 
     <!-- Контакти -->
+    <!-- Вступ 2025 (форма) -->
+    <section id="admission" class="admission">
+        <h2>Вступ 2025</h2>
+
+        <div class="admission__inner">
+            <div class="admission__photo">
+                <img src="assets/img/boy%202.png" alt="Фото для форми вступу" />
+            </div>
+
+            <!-- Права частина: форма -->
+            <form class="admission__form" action="#" method="post">
+                <label>
+                    Ваше ім’я та прізвище
+                    <input type="text" name="fullname" placeholder="Ваше ім’я та прізвище" required />
+                </label>
+
+                <label>
+                    Контактний телефон *
+                    <input type="tel" name="phone" placeholder="+380..." required />
+                </label>
+
+                <label>
+                    Електронна пошта *
+                    <input type="email" name="email" placeholder="example@mail.com" required />
+                </label>
+
+                <label>
+                    Telegram *
+                    <input type="text" name="telegram" placeholder="@username" required />
+                </label>
+
+                <label>
+                    Бали НМТ — Математика *
+                    <input type="number" name="nmt_math" min="100" max="200" placeholder="100–200" required />
+                </label>
+
+                <label>
+                    Бали НМТ — Українська мова *
+                    <input type="number" name="nmt_ua" min="100" max="200" placeholder="100–200" required />
+                </label>
+
+                <label>
+                    Бали НМТ — Історія України *
+                    <input type="number" name="nmt_history" min="100" max="200" placeholder="100–200" required />
+                </label>
+
+                <label>
+                    Четвертий предмет з НМТ і бал за ним *
+                    <input type="text" name="nmt_fourth" placeholder="Напр.: Англійська — 180" required />
+                </label>
+
+                <label>
+                    Які напрями вам цікаві?
+                    <textarea name="interests" placeholder="Напишіть коротко..."></textarea>
+                </label>
+
+                <button type="submit">Відправити</button>
+            </form>
+        </div>
+    </section>
     <section id="contact">
         <h2>Контакти</h2>
 
@@ -231,3 +291,83 @@
 <script src="js/main.js"></script>
 </body>
 </html>
+<!-- Навчальний план (таблиця) -->
+<section id="plan">
+    <h2>Навчальний план (1 курс)</h2>
+
+    <div class="table-wrap">
+        <table class="plan-table">
+            <caption>Дисципліни та кількість кредитів за семестрами</caption>
+
+            <thead>
+            <tr>
+                <th colspan="4">1 курс</th>
+            </tr>
+            <tr>
+                <th>1 семестр</th>
+                <th>Кредити</th>
+                <th>2 семестр</th>
+                <th>Кредити</th>
+            </tr>
+            </thead>
+
+            <tbody>
+            <tr>
+                <td>Мовні компетентності (іноземна мова)</td>
+                <td>3.00</td>
+                <td>Іноземна мова</td>
+                <td>3.00</td>
+            </tr>
+            <tr>
+                <td>Українські студії</td>
+                <td>3.00</td>
+                <td>Формування системного наукового світогляду (за вибором)</td>
+                <td>3.00</td>
+            </tr>
+            <tr>
+                <td>Правова компетентність (на вибір)</td>
+                <td>3.00</td>
+                <td>Основи теорії кіл</td>
+                <td>4.00</td>
+            </tr>
+            <tr>
+                <td>Вища математика</td>
+                <td>5.00</td>
+                <td>Вища математика</td>
+                <td>5.00</td>
+            </tr>
+            <tr>
+                <td>Дискретна математика</td>
+                <td>5.00</td>
+                <td>Фізика</td>
+                <td>5.00</td>
+            </tr>
+            <tr>
+                <td>Основи інфокомунікацій</td>
+                <td>5.00</td>
+                <td>Алгоритми і структури даних</td>
+                <td>4.00</td>
+            </tr>
+            <tr>
+                <td>Програмування на Python</td>
+                <td>4.50</td>
+                <td>Програмування на Python</td>
+                <td>4.50</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Опис під таблицею -->
+    <div class="plan-desc">
+        <p>
+            Перший курс формує базові компетентності: гуманітарні дисципліни, математичну підготовку
+            та фундаментальні основи ІТ й інфокомунікацій. У 1 семестрі акцент на вищій та дискретній
+            математиці, основах інфокомунікацій і старті програмування на Python.
+        </p>
+        <p>
+            У 2 семестрі додаються фізика, основи теорії кіл та алгоритми і структури даних.
+            Програмування на Python продовжується для закріплення практичних навичок.
+        </p>
+    </div>
+</section>
