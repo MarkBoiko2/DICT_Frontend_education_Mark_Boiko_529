@@ -1,0 +1,53 @@
+.news__video {
+  width: min(900px, 100%);
+  margin: 0 auto 18px;
+  display: block;
+  border-radius: 14px;
+}
+
+.news__carousel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.news__btn {
+  padding: 8px 10px;
+  border: 1px solid #aaa;
+  background: #fff;
+  cursor: pointer;
+}
+
+.news__list {
+  position: relative;
+  display: flex;
+  gap: 26px;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: min(900px, 100%);
+}
+
+/* ВОТ ЭТО и есть “ровная перпендикулярная линия” между двумя новостями */
+.news__list::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 10px;
+  bottom: 10px;
+  width: 1px;
+  background: $color-red;
+  transform: translateX(-50%);
+}
+
+/* На маленьких экранах убираем разделитель, чтобы не мешал */
+@media (max-width: 700px) {
+  .news__list::after { display: none; }
+}
+
+.news__item {
+  width: min(360px, 100%);
+  text-align: center;
+}
+.news__content { padding: 10px; }

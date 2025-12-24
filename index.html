@@ -4,14 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Кафедра ІКТ ХАІ — Домашня сторінка</title>
-    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/main.css" />
 </head>
 
 <body>
-<!-- HEADER -->
-<header id="top">
-    <div>
-        <a href="#top" aria-label="На початок сторінки">
+<header id="top" class="site-header">
+    <div class="container header__inner">
+        <a href="#top" aria-label="На початок сторінки" class="header__logo">
             <img
                     src="assets/img/DICT_logo_medium_512x241.png"
                     alt="Логотип кафедри"
@@ -20,7 +19,7 @@
             />
         </a>
 
-        <nav aria-label="Головне меню">
+        <nav aria-label="Головне меню" class="header__nav">
             <ul>
                 <li><a href="#specialties">Спеціальності</a></li>
                 <li><a href="#numbers">Якщо в числах</a></li>
@@ -34,121 +33,119 @@
             </ul>
         </nav>
 
-        <div>
+        <div class="header__tools">
             <button type="button" aria-label="Пошук">🔍</button>
             <a href="#" aria-label="Перемикнути мову на English">EN</a>
         </div>
     </div>
 </header>
 
-<!-- MAIN -->
 <main>
     <!-- Банер -->
-    <section aria-label="Банер">
-        <h1>Вітаємо на сайті кафедри Інформаційних і комунікаційних технологій ім. О.О. Зеленського!</h1>
-        <p>Це перший тестовий варіант нашого навчального проєкту.</p>
+    <section aria-label="Банер" class="banner">
+        <div class="container">
+            <h1>Вітаємо на сайті кафедри Інформаційних і комунікаційних технологій ім. О.О. Зеленського!</h1>
+            <p>Це перший тестовий варіант нашого навчального проєкту.</p>
 
-        <h2>Створюй майбутнє. Тут і зараз!</h2>
-        <p>
-            Вибери не просто освіту — обери шлях до свого технологічного майбутнього!
-            Кафедра ІКТ ХАІ — це місце, де ідеї стають реальністю, а знання відкривають
-            двері до кар’єри мрії. Почни свій шлях вже сьогодні!
-        </p>
+            <h2>Створюй майбутнє. Тут і зараз!</h2>
+            <p>
+                Вибери не просто освіту — обери шлях до свого технологічного майбутнього!
+                Кафедра ІКТ ХАІ — це місце, де ідеї стають реальністю, а знання відкривають
+                двері до кар’єри мрії. Почни свій шлях вже сьогодні!
+            </p>
 
-        <img
-                src="assets/img/image.png"
-                alt="Банер кафедри"
-                title="Банер кафедри"
-        />
+            <img src="assets/img/image.png" alt="Банер кафедри" title="Банер кафедри" />
+        </div>
     </section>
 
     <!-- Наші спеціальності -->
-    <section id="specialties">
-        <h2>Наші спеціальності</h2>
-        <p>
-            Ми спеціалізуємось на підготовці фахівців в області мережевих, програмних та
-            інформаційних технологій за двома напрямками 172 — Електронні комунікації та
-            радіотехніка і 126 — Інформаційні системи та технології.
-        </p>
+    <section id="specialties" class="specialties">
+        <div class="container">
+            <h2>Наші спеціальності</h2>
+            <p>
+                Ми спеціалізуємось на підготовці фахівців в області мережевих, програмних та
+                інформаційних технологій за двома напрямками 172 — Електронні комунікації та
+                радіотехніка і 126 — Інформаційні системи та технології.
+            </p>
 
-        <div>
-            <article>
-                <h3>172</h3>
-                <p>Електронні комунікації та радіотехніка</p>
-            </article>
+            <div class="specialties__grid">
+                <article class="specialties__card">
+                    <h3>172</h3>
+                    <p>Електронні комунікації та радіотехніка</p>
+                </article>
 
-            <article>
-                <h3>126</h3>
-                <p>Інформаційні системи та технології</p>
-            </article>
+                <article class="specialties__card">
+                    <h3>126</h3>
+                    <p>Інформаційні системи та технології</p>
+                </article>
+            </div>
         </div>
     </section>
 
     <!-- Якщо в числах -->
-    <section id="numbers">
-        <h2>Якщо в числах</h2>
+    <section id="numbers" class="in-numbers">
+        <div class="container">
+            <h2>Якщо в числах</h2>
 
-        <div>
-            <article>
-                <h3>18</h3>
-                <p>Викладачів</p>
-            </article>
+            <div class="in-numbers__row">
+                <article class="in-numbers__item">
+                    <h3>18</h3>
+                    <p>Викладачів</p>
+                </article>
 
-            <article>
-                <h3>65</h3>
-                <p>Дисциплін</p>
-            </article>
+                <article class="in-numbers__item">
+                    <h3>65</h3>
+                    <p>Дисциплін</p>
+                </article>
 
-            <article>
-                <h3>1200+</h3>
-                <p>Випускників</p>
-            </article>
+                <article class="in-numbers__item">
+                    <h3>1200+</h3>
+                    <p>Випускників</p>
+                </article>
 
-            <article>
-                <h3>∞</h3>
-                <p>Можливостей для розвитку</p>
-            </article>
+                <article class="in-numbers__item">
+                    <h3>∞</h3>
+                    <p>Можливостей для розвитку</p>
+                </article>
+            </div>
         </div>
     </section>
 
     <!-- Відгуки + AUDIO -->
-    <section id="reviews">
-        <h2>#DICTExperience</h2>
+    <section id="reviews" class="feedbacks">
+        <div class="container">
+            <h2>#DICTExperience</h2>
 
-        <div aria-label="Карусель відгуків">
-            <button type="button" aria-label="Попередній відгук">◀</button>
+            <div aria-label="Карусель відгуків" class="feedbacks__carousel">
+                <button type="button" aria-label="Попередній відгук" class="carousel__btn">◀</button>
 
-            <div>
-                <article>
-                    <h3>Випускник 1</h3>
-                    <p>Кафедра дала мені сильну базу й мотивацію працювати над реальними проєктами.</p>
-                </article>
+                <div class="feedbacks__list">
+                    <article class="feedbacks__item">
+                        <h3>Випускник 1</h3>
+                        <p>Кафедра дала мені сильну базу й мотивацію працювати над реальними проєктами.</p>
+                    </article>
 
-                <article>
-                    <h3>Випускник 2</h3>
-                    <p>Навчання допомогло сформувати портфоліо та отримати першу роботу в ІТ.</p>
-                </article>
+                    <article class="feedbacks__item">
+                        <h3>Випускник 2</h3>
+                        <p>Навчання допомогло сформувати портфоліо та отримати першу роботу в ІТ.</p>
+                    </article>
+                </div>
+
+                <button type="button" aria-label="Наступний відгук" class="carousel__btn">▶</button>
             </div>
 
-            <button type="button" aria-label="Наступний відгук">▶</button>
+            <p class="feedbacks__audio-title"><strong>Аудіо-відгук:</strong></p>
+            <audio controls class="feedbacks__audio">
+                <source src="assets/media/file_example_MP3_700KB.mp3" type="audio/mpeg" />
+                Ваш браузер не підтримує аудіо.
+            </audio>
         </div>
-
-        <p><strong>Аудіо-відгук:</strong></p>
-        <audio controls>
-            <source src="assets/media/file_example_MP3_700KB.mp3" type="audio/mpeg" />
-            Ваш браузер не підтримує аудіо.
-        </audio>
     </section>
 
     <!-- Наука -->
     <section id="science" class="science">
-        <div class="science__inner">
-            <img
-                    src="assets/img/Science.png"
-                    alt="Наука та інновації"
-                    title="Наука та інновації"
-            />
-
+        <div class="container science__inner">
+            <img src="assets/img/Science.png" alt="Наука та інновації" title="Наука та інновації" />
             <div class="science__caption">
                 <h2>Наука та інновації</h2>
                 <p>Від аудиторії — до реального проєкту</p>
@@ -157,217 +154,170 @@
     </section>
 
     <!-- Нам довіряють -->
-    <section id="trusted">
-        <h2>Нам довіряють</h2>
+    <section id="trusted" class="trusted">
+        <div class="container">
+            <h2>Нам довіряють</h2>
 
-        <div class="logos" aria-label="Логотипи компаній-партнерів">
-            <img class="logo logo--invert" src="assets/img/dataart.svg" alt="DataArt" title="DataArt" />
-            <img class="logo logo--icon"   src="assets/img/viber.svg" alt="Viber" title="Viber" />
-            <img class="logo logo--icon"   src="assets/img/telegram.svg" alt="Telegram" title="Telegram" />
-            <img class="logo logo--invert" src="assets/img/softserve.svg" alt="SoftServe" title="SoftServe" />
-            <img class="logo logo--invert" src="assets/img/sigma.svg" alt="Sigma Software" title="Sigma Software" />
+            <div class="trusted__logos" aria-label="Логотипи компаній-партнерів">
+                <img class="logo logo--invert" src="assets/img/dataart.svg" alt="DataArt" />
+                <img class="logo logo--icon" src="assets/img/viber.svg" alt="Viber" />
+                <img class="logo logo--icon" src="assets/img/telegram.svg" alt="Telegram" />
+                <img class="logo logo--invert" src="assets/img/softserve.svg" alt="SoftServe" />
+                <img class="logo logo--invert" src="assets/img/sigma.svg" alt="Sigma Software" />
+            </div>
         </div>
     </section>
 
     <!-- Вступ -->
     <section id="admission" class="admission">
-        <h2>Вступ 2025</h2>
+        <div class="container">
+            <h2>Вступ 2025</h2>
 
-        <div class="admission__inner">
-            <div class="admission__photo">
-                <img src="assets/img/boy%202.png" alt="Фото для форми вступу" />
+            <div class="admission__inner">
+                <div class="admission__photo">
+                    <img src="assets/img/boy%202.png" alt="Фото для форми вступу" />
+                </div>
+
+                <form class="admission__form" action="#" method="post">
+                    <label>Ваше ім’я та прізвище
+                        <input type="text" name="fullname" placeholder="Ваше ім’я та прізвище" required />
+                    </label>
+
+                    <label>Контактний телефон *
+                        <input type="tel" name="phone" placeholder="+380..." required />
+                    </label>
+
+                    <label>Електронна пошта *
+                        <input type="email" name="email" placeholder="example@mail.com" required />
+                    </label>
+
+                    <label>Telegram *
+                        <input type="text" name="telegram" placeholder="@username" required />
+                    </label>
+
+                    <label>Бали НМТ — Математика *
+                        <input type="number" name="nmt_math" min="100" max="200" placeholder="100–200" required />
+                    </label>
+
+                    <label>Бали НМТ — Українська мова *
+                        <input type="number" name="nmt_ua" min="100" max="200" placeholder="100–200" required />
+                    </label>
+
+                    <label>Бали НМТ — Історія України *
+                        <input type="number" name="nmt_history" min="100" max="200" placeholder="100–200" required />
+                    </label>
+
+                    <label>Четвертий предмет з НМТ і бал за ним *
+                        <input type="text" name="nmt_fourth" placeholder="Напр.: Англійська — 180" required />
+                    </label>
+
+                    <label>Які напрями вам цікаві?
+                        <textarea name="interests" placeholder="Напишіть коротко..."></textarea>
+                    </label>
+
+                    <button type="submit">Відправити</button>
+                </form>
             </div>
-
-            <form class="admission__form" action="#" method="post">
-                <label>
-                    Ваше ім’я та прізвище
-                    <input type="text" name="fullname" placeholder="Ваше ім’я та прізвище" required />
-                </label>
-
-                <label>
-                    Контактний телефон *
-                    <input type="tel" name="phone" placeholder="+380..." required />
-                </label>
-
-                <label>
-                    Електронна пошта *
-                    <input type="email" name="email" placeholder="example@mail.com" required />
-                </label>
-
-                <label>
-                    Telegram *
-                    <input type="text" name="telegram" placeholder="@username" required />
-                </label>
-
-                <label>
-                    Бали НМТ — Математика *
-                    <input type="number" name="nmt_math" min="100" max="200" placeholder="100–200" required />
-                </label>
-
-                <label>
-                    Бали НМТ — Українська мова *
-                    <input type="number" name="nmt_ua" min="100" max="200" placeholder="100–200" required />
-                </label>
-
-                <label>
-                    Бали НМТ — Історія України *
-                    <input type="number" name="nmt_history" min="100" max="200" placeholder="100–200" required />
-                </label>
-
-                <label>
-                    Четвертий предмет з НМТ і бал за ним *
-                    <input type="text" name="nmt_fourth" placeholder="Напр.: Англійська — 180" required />
-                </label>
-
-                <label>
-                    Які напрями вам цікаві?
-                    <textarea name="interests" placeholder="Напишіть коротко..."></textarea>
-                </label>
-
-                <button type="submit">Відправити</button>
-            </form>
         </div>
     </section>
 
     <!-- Контакти -->
-    <section id="contact">
-        <h2>Контакти</h2>
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Контакти</h2>
 
-        <address>
-            <p>61070, Харків, вул. Вадима Манька, 17</p>
-            <p>НАУ ім. М.Є. Жуковського “ХАІ”</p>
-            <p>Кафедра інформаційно-комунікаційних технологій №504</p>
-            <p><a href="mailto:k504@khai.edu">k504@khai.edu</a></p>
-            <p><a href="tel:+380995025775">+38 (099) 502-57-75</a></p>
-        </address>
-    </section>
-
-    <!-- Навчальний план -->
-    <section id="plan">
-        <h2>Навчальний план (1 курс)</h2>
-
-        <div class="table-wrap">
-            <table class="plan-table">
-                <caption>Дисципліни та кількість кредитів за семестрами</caption>
-
-                <thead>
-                <tr>
-                    <th colspan="4">1 курс</th>
-                </tr>
-                <tr>
-                    <th>1 семестр</th>
-                    <th>Кредити</th>
-                    <th>2 семестр</th>
-                    <th>Кредити</th>
-                </tr>
-                </thead>
-
-                <tbody>
-                <tr>
-                    <td>Мовні компетентності (іноземна мова)</td>
-                    <td>3.00</td>
-                    <td>Іноземна мова</td>
-                    <td>3.00</td>
-                </tr>
-                <tr>
-                    <td>Українські студії</td>
-                    <td>3.00</td>
-                    <td>Формування системного наукового світогляду (за вибором)</td>
-                    <td>3.00</td>
-                </tr>
-                <tr>
-                    <td>Правова компетентність (на вибір)</td>
-                    <td>3.00</td>
-                    <td>Основи теорії кіл</td>
-                    <td>4.00</td>
-                </tr>
-                <tr>
-                    <td>Вища математика</td>
-                    <td>5.00</td>
-                    <td>Вища математика</td>
-                    <td>5.00</td>
-                </tr>
-                <tr>
-                    <td>Дискретна математика</td>
-                    <td>5.00</td>
-                    <td>Фізика</td>
-                    <td>5.00</td>
-                </tr>
-                <tr>
-                    <td>Основи інфокомунікацій</td>
-                    <td>5.00</td>
-                    <td>Алгоритми і структури даних</td>
-                    <td>4.00</td>
-                </tr>
-                <tr>
-                    <td>Програмування на Python</td>
-                    <td>4.50</td>
-                    <td>Програмування на Python</td>
-                    <td>4.50</td>
-                </tr>
-                </tbody>
-            </table>
-        </div>
-
-        <div class="plan-desc">
-            <p>
-                Перший курс формує базові компетентності: гуманітарні дисципліни, математичну підготовку
-                та фундаментальні основи ІТ й інфокомунікацій. У 1 семестрі акцент на вищій та дискретній
-                математиці, основах інфокомунікацій і старті програмування на Python.
-            </p>
-            <p>
-                У 2 семестрі додаються фізика, основи теорії кіл та алгоритми і структури даних.
-                Програмування на Python продовжується для закріплення практичних навичок.
-            </p>
+            <address>
+                <p>61070, Харків, вул. Вадима Манька, 17</p>
+                <p>НАУ ім. М.Є. Жуковського “ХАІ”</p>
+                <p>Кафедра інформаційно-комунікаційних технологій №504</p>
+                <p><a href="mailto:k504@khai.edu">k504@khai.edu</a></p>
+                <p><a href="tel:+380995025775">+38 (099) 502-57-75</a></p>
+            </address>
         </div>
     </section>
 
-    <!-- Новини + VIDEO -->
-    <section id="news">
-        <h2>Новини</h2>
+    <!-- План -->
+    <section id="plan" class="plan">
+        <div class="container">
+            <h2>Навчальний план (1 курс)</h2>
 
-        <video autoplay muted loop playsinline>
-            <source src="assets/media/file_example_MP4_480_1_5MG.mp4" type="video/mp4" />
-            Ваш браузер не підтримує відео.
-        </video>
-
-        <div aria-label="Карусель новин" class="news__carousel">
-            <button type="button" aria-label="Попередня новина" class="news__btn">◀</button>
-
-            <div class="news__list">
-                <article class="news__item">
-                    <div class="news__content">
-                        <h3>Заголовок новини</h3>
-                        <p>Тут буде блок новин (плейсхолдер).</p>
-                    </div>
-                </article>
-
-                <article class="news__item">
-                    <div class="news__content">
-                        <h3>Заголовок новини</h3>
-                        <p>Тут буде блок новин (плейсхолдер).</p>
-                    </div>
-                </article>
+            <div class="table-wrap">
+                <table class="plan-table">
+                    <caption>Дисципліни та кількість кредитів за семестрами</caption>
+                    <thead>
+                    <tr><th colspan="4">1 курс</th></tr>
+                    <tr>
+                        <th>1 семестр</th><th>Кредити</th>
+                        <th>2 семестр</th><th>Кредити</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr><td>Мовні компетентності (іноземна мова)</td><td>3.00</td><td>Іноземна мова</td><td>3.00</td></tr>
+                    <tr><td>Українські студії</td><td>3.00</td><td>Формування системного наукового світогляду (за вибором)</td><td>3.00</td></tr>
+                    <tr><td>Правова компетентність (на вибір)</td><td>3.00</td><td>Основи теорії кіл</td><td>4.00</td></tr>
+                    <tr><td>Вища математика</td><td>5.00</td><td>Вища математика</td><td>5.00</td></tr>
+                    <tr><td>Дискретна математика</td><td>5.00</td><td>Фізика</td><td>5.00</td></tr>
+                    <tr><td>Основи інфокомунікацій</td><td>5.00</td><td>Алгоритми і структури даних</td><td>4.00</td></tr>
+                    <tr><td>Програмування на Python</td><td>4.50</td><td>Програмування на Python</td><td>4.50</td></tr>
+                    </tbody>
+                </table>
             </div>
 
-            <button type="button" aria-label="Наступна новина" class="news__btn">▶</button>
+            <div class="plan-desc">
+                <p>
+                    Перший курс формує базові компетентності: гуманітарні дисципліни, математичну підготовку
+                    та фундаментальні основи ІТ й інфокомунікацій. У 1 семестрі акцент на вищій та дискретній
+                    математиці, основах інфокомунікацій і старті програмування на Python.
+                </p>
+                <p>
+                    У 2 семестрі додаються фізика, основи теорії кіл та алгоритми і структури даних.
+                    Програмування на Python продовжується для закріплення практичних навичок.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Новини -->
+    <section id="news" class="news">
+        <div class="container">
+            <h2>Новини</h2>
+
+            <video autoplay muted loop playsinline class="news__video">
+                <source src="assets/media/file_example_MP4_480_1_5MG.mp4" type="video/mp4" />
+                Ваш браузер не підтримує відео.
+            </video>
+
+            <div aria-label="Карусель новин" class="news__carousel">
+                <button type="button" aria-label="Попередня новина" class="news__btn">◀</button>
+
+                <div class="news__list">
+                    <article class="news__item">
+                        <div class="news__content">
+                            <h3>Заголовок новини</h3>
+                            <p>Тут буде блок новин (плейсхолдер).</p>
+                        </div>
+                    </article>
+
+                    <article class="news__item">
+                        <div class="news__content">
+                            <h3>Заголовок новини</h3>
+                            <p>Тут буде блок новин (плейсхолдер).</p>
+                        </div>
+                    </article>
+                </div>
+
+                <button type="button" aria-label="Наступна новина" class="news__btn">▶</button>
+            </div>
         </div>
     </section>
 </main>
 
-<!-- FOOTER -->
-<footer>
-    <div>
-        <img
-                src="assets/img/DICT_logo_medium_512x241.png"
-                alt="Логотип кафедри"
-                title="Логотип кафедри"
-                width="256"
-        />
+<footer class="site-footer">
+    <div class="container footer__inner">
+        <img src="assets/img/DICT_logo_medium_512x241.png" alt="Логотип кафедри" width="256" />
         <p><strong>Контакти:</strong></p>
         <p><a href="mailto:k504@khai.edu">k504@khai.edu</a></p>
         <p><a href="tel:+380995025775">+38 (099) 502-57-75</a></p>
-
         <small>© Кафедра ІКТ ХАІ</small>
     </div>
 </footer>
@@ -375,4 +325,3 @@
 <script src="js/main.js"></script>
 </body>
 </html>
-

@@ -1,0 +1,31 @@
+.feedbacks__carousel {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.feedbacks__list {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.feedbacks__item {
+  padding: 20px;
+  border: 1px solid #8e8e8e;
+  border-radius: 20px;
+  width: min(520px, 100%);
+}
+
+.carousel__btn {
+  padding: 8px 10px;
+  border: 1px solid #aaa;
+  background: #fff;
+  cursor: pointer;
+}
+
+.feedbacks__audio-title { text-align: center; margin-top: 12px; }
+.feedbacks__audio { display: block; margin: 0 auto; }

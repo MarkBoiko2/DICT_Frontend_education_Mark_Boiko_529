@@ -1,0 +1,393 @@
+@charset "UTF-8";
+/* Fonts */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  color: #222;
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  width: min(1100px, 100%);
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+section {
+  padding: 40px 0;
+}
+
+h1 {
+  font-size: 34px;
+  margin: 0 0 12px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 28px;
+  margin: 0 0 16px;
+  text-align: center;
+}
+
+h3 {
+  font-size: 18px;
+  margin: 0 0 8px;
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+.banner img {
+  width: min(900px, 100%);
+  margin: 12px auto 0;
+  border-radius: 14px;
+}
+
+/* План — чтобы был по центру */
+.plan .table-wrap {
+  overflow-x: auto;
+  padding: 10px 0 20px;
+}
+
+.plan .plan-table {
+  width: min(1050px, 100%);
+  margin: 0 auto; /* центрируем */
+  border-collapse: collapse;
+  background: #fff;
+  color: #222;
+}
+
+.plan .plan-table th,
+.plan .plan-table td {
+  border: 1px solid #ddd;
+  padding: 12px 14px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.plan .plan-table thead th {
+  background: #f3f3f3;
+}
+
+.plan .plan-desc {
+  width: min(1050px, 100%);
+  margin: 0 auto;
+  text-align: left;
+  line-height: 1.6;
+  padding: 0 10px;
+}
+
+/* Контакты по центру */
+.contact {
+  text-align: center;
+}
+
+.contact address {
+  font-style: italic;
+}
+
+/* Наука + trusted + admission чтобы не разваливались */
+.science {
+  background: #0f0f10;
+  color: #fff;
+  padding: 48px 0 24px;
+}
+
+.science__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.science__inner img {
+  width: min(720px, 100%);
+  border-radius: 16px;
+}
+
+.trusted {
+  background: #0f0f10;
+  color: #fff;
+  padding: 18px 0 44px;
+}
+
+.trusted__logos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 36px;
+  align-items: center;
+  justify-items: center;
+}
+
+.logo {
+  display: block;
+  max-width: 240px;
+  height: 64px;
+  width: auto;
+}
+
+.logo--invert {
+  filter: brightness(0) invert(1);
+}
+
+.logo--icon {
+  height: 78px;
+  width: 78px;
+  max-width: none;
+  filter: none;
+}
+
+.admission {
+  padding: 48px 0;
+  background: #111;
+  color: #fff;
+}
+
+.admission__inner {
+  display: flex;
+  gap: 28px;
+  align-items: stretch;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.admission__photo {
+  flex: 1 1 420px;
+  max-width: 520px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.admission__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* фикс огромной картинки */
+}
+
+.admission__form {
+  flex: 1 1 420px;
+  max-width: 520px;
+  background: #161616;
+  border-radius: 16px;
+  padding: 22px;
+  text-align: left;
+}
+
+.admission__form label {
+  display: block;
+  margin-top: 14px;
+  font-size: 14px;
+  opacity: 0.95;
+}
+
+.admission__form input,
+.admission__form textarea {
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 12px;
+  border: 1px solid #333;
+  border-radius: 10px;
+  background: #0f0f10;
+  color: #fff;
+  outline: none;
+}
+
+.admission__form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.admission__form button {
+  margin-top: 16px;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 10px;
+  background: #ff3b3b;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.site-header {
+  padding: 20px 0;
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.header__nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.header__nav a {
+  text-decoration: none;
+  color: #222;
+}
+
+.header__tools {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.site-footer {
+  padding: 40px 0;
+  text-align: center;
+}
+
+.footer__inner a {
+  color: #222;
+}
+
+.specialties__grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.specialties__card {
+  padding: 20px;
+  border: 1px solid #8e8e8e;
+  border-radius: 20px;
+  width: min(420px, 100%);
+}
+
+.in-numbers__row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0;
+}
+
+.in-numbers__item {
+  padding: 10px 22px;
+  text-align: center;
+  min-width: 160px;
+}
+
+/* линии между элементами (без пропусков) */
+.in-numbers__item + .in-numbers__item {
+  border-left: 1px solid #ff3b3b;
+}
+
+.feedbacks__carousel {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.feedbacks__list {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.feedbacks__item {
+  padding: 20px;
+  border: 1px solid #8e8e8e;
+  border-radius: 20px;
+  width: min(520px, 100%);
+}
+
+.carousel__btn {
+  padding: 8px 10px;
+  border: 1px solid #aaa;
+  background: #fff;
+  cursor: pointer;
+}
+
+.feedbacks__audio-title {
+  text-align: center;
+  margin-top: 12px;
+}
+
+.feedbacks__audio {
+  display: block;
+  margin: 0 auto;
+}
+
+.news__video {
+  width: min(900px, 100%);
+  margin: 0 auto 18px;
+  display: block;
+  border-radius: 14px;
+}
+
+.news__carousel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.news__btn {
+  padding: 8px 10px;
+  border: 1px solid #aaa;
+  background: #fff;
+  cursor: pointer;
+}
+
+.news__list {
+  position: relative;
+  display: flex;
+  gap: 26px;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: min(900px, 100%);
+}
+
+/* ВОТ ЭТО и есть “ровная перпендикулярная линия” между двумя новостями */
+.news__list::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 10px;
+  bottom: 10px;
+  width: 1px;
+  background: #ff3b3b;
+  transform: translateX(-50%);
+}
+
+/* На маленьких экранах убираем разделитель, чтобы не мешал */
+@media (max-width: 700px) {
+  .news__list::after {
+    display: none;
+  }
+}
+.news__item {
+  width: min(360px, 100%);
+  text-align: center;
+}
+
+.news__content {
+  padding: 10px;
+}
+
+/*# sourceMappingURL=main.css.map */

@@ -1,0 +1,12 @@
+.specialties__grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.specialties__card {
+  padding: 20px;
+  border: 1px solid #8e8e8e;
+  border-radius: 20px;
+  width: min(420px, 100%);
+}
