@@ -1,0 +1,29 @@
+.site-header { padding: 20px 0; }
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.header__nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.header__nav a {
+  text-decoration: none;
+  color: $color-text;
+}
+
+.header__tools {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}

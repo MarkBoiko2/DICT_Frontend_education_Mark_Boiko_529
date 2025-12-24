@@ -1,0 +1,17 @@
+.in-numbers__row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0;
+}
+
+.in-numbers__item {
+  padding: 10px 22px;
+  text-align: center;
+  min-width: 160px;
+}
+
+/* линии между элементами (без пропусков) */
+.in-numbers__item + .in-numbers__item {
+  border-left: 1px solid $color-red;
+}
